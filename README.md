@@ -55,6 +55,14 @@
 - الترخيص: MIT وApache-2.0 · إصدارات موثّقة لكل مشروع رئيسي
 - كل قرار معماري كبير موثّق في ADR داخل `docs/adr/`
 
+
+## الموقع | Website
+
+صفحة المشاريع الرئيسية في هذا المستودع: **[docs/index.html](docs/index.html)** —
+تُنشر تلقائياً عبر GitHub Pages بعد تفعيل:
+`Settings → Pages → Build and deployment → Source: Deploy from a branch → main /docs`
+(لا يمكن لتطبيق GitHub إضافة ملفات `.github/workflows/` بسبب صلاحياته؛ التفعيل بزر واحد من الواجهة).
+
 ## تواصل | Contact
 
 <a href="mailto:vixonasupport@gmail.com?subject=طلب%20%D9%82%D8%B1%D8%B7%D8%A9%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9"><img src="https://img.shields.io/badge/%D8%A5%D8%B1%D8%B3%D9%84%D9%86%D8%A7-vixonasupport@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="email" /></a>
